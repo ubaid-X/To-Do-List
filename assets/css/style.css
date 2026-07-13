@@ -72,6 +72,24 @@ li {
     right: 7.5rem;
 }
 
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+    background-color: black;
+    color: white;
+}
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+.footer a:hover {
+    color: #c97828;
+    text-decoration: underline;
+}
+
 /* for mobiles */
 @media only screen and (max-width: 314px) {
     body {
